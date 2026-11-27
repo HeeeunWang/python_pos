@@ -84,8 +84,7 @@ with tab2:
                 st.session_state.pos_orders.append(
                     {"product": clean_name, "quantity": int(p_qty), "price": int(p_price)}
                 )
-                st.success(f"'{clean_name}' {p_qty}개 (총 {p_qty * p_price:,}원) 주문이 등록되었습니다! 대시보드 탭에서 확인하세요.")
-                
+                st.success(f"'{clean_name}' {p_qty}개 (총 {p_qty * p_price:,}원) 주문이 등록되었습니다! 대시보드 탭에서 확인하세요.")  
 with tab3:
     print("tab3 rerun?")
     st.subheader("데이터 기반 간단 Q&A")
